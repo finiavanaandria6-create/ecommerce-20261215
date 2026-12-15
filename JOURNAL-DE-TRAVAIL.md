@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Sandaniaina Finiavana |Orima Mijoro | terminé|Correction |
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
@@ -50,7 +50,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
+|15/12/2026|15:00|16:08|Sandaniaina Finiavana ANDRIANOELISOA|Installation FlightPHP, layout, header, footer, chemins `/assets`|footer.php,header.php,fiche.php,home.php,layout.php,index.php|Étape 0 : mise en place technique|OK|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 | | | | | | | | | |
 | | | | | | | | | |
@@ -66,29 +66,34 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :15:15**
+- **Auteur :** Sandaniaina Finiavana
+- **Outil et modèle :** GitHub Copilot
+- **Étape concernée :**Installation FlightPHP, layout, header, footer, chemins `/assets`
+- **Objectif visé :**Creer les repertoires correspondant à la TP en installannt les nécéssaires
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+À faire
+• Copier le dossier assets/ du template dans public/assets/.
+• Créer layout.php, partials/header.php et partials/footer.php à partir de index.html.
+• Créer home.php avec le contenu de la page d'accueil (bannière, sections).
+
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
-
+Le lint et les trois routes passent. Le contrôle automatisé des images a pris les expressions PHP interpolées pour des chemins littéraux; je vérifie les noms de fichiers concrets des cartes et de la galerie avant de conclure.
 > ...
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
 - **Modifications faites par l'étudiant et raison :**
 - **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
+excécution
+- **Fichier(s) et commit concernés :**footer.php,header.php,layout.php.home.php
 - **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
-
+La fonction page() dans index.php demande à Flight de rendre le header, le footer et le contenu demandé, puis les assemble dans le layout commun. La page d’accueil affiche les collections et sections Hexashop, tandis que le layout charge les fichiers CSS et JavaScript depuis assets pour appliquer le style et les interactions.
 ### Prompt n° 2
 
 - **Date et heure :**
@@ -119,7 +124,7 @@ Un bloc par prompt. Copier le modèle.
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | | | | |
+| 1 | Sandaniaina Finiavana|0 |telle quelle |Correction |
 | 2 | | | | |
 
 ---
@@ -167,7 +172,7 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
-| 0 | | |
+| 0 |oui | |
 | 1 | | |
 | 2 | | |
 | 3 | | |
@@ -180,7 +185,7 @@ git shortlog -sne --all
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [] Le dépôt est accessible à l'enseignant (public ou accès accordé)
 - [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
 - [ ] Tous les membres ont des commits à leur nom
 - [ ] Les messages de commit suivent le format `[etape-N] description courte`
