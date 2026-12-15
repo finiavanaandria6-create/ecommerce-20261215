@@ -22,7 +22,7 @@
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
 | 1 | ANNDRIANOELISOA|Sandaniaina Finiavana |ETU004717 |finiavanaandria6@gmail.com |FiniavanaAndria finiavanaandria6@gmail.com |
-| 2 | | | | | |
+| 2 | RAKOTONDRAZAKA | Orima Mijoro | ETU004862 | orimamijoro@gmial.com | etu004862 |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -151,9 +151,14 @@ git shortlog -sne --all
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | | |
-| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | |Les chemins /assets/... sont absolus : ils commencent à la racine du site, donc vers public/assets/..., quel que soit l’URL actuelle.Ainsi, /assets/css/style.css fonctionne aussi sur /fiche/12, tandis que assets/css/style.css chercherait /fiche/assets/css/style.css.|
+
+| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | |Une requête préparée empêche qu’une valeur saisie modifie la structure du SQL — c’est la protection contre les injections. .|
+
+
 | Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
+
+
 | Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
 
 ---
